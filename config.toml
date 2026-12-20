@@ -10,7 +10,8 @@ defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = false
 [languages]
   [languages.ru]
-    baseURL = 'https://siriusfrk.ru/'
+    # siriusfrk.ru is only a 308 to siriusfrk.me since 2026-11-07: Russian lives under /ru/ there.
+    baseURL = 'https://siriusfrk.me/ru/'
     contentDir = 'content/ru'
     disabled = false
     languageDirection = 'ltr'
